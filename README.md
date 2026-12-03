@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-**Name:** Sai Sumanth A
+**Name:** Sai vittal hospet
 
-**Roll Number:** R25EF234
+**Roll Number:** R25EF235
 
 **Course:** Portfolio Building (B25CS0311)
 
